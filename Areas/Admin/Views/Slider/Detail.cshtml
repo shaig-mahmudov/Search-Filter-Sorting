@@ -1,0 +1,19 @@
+﻿@model GetAllSliderVM
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Slider Detail</h4>
+
+            <div class="form-group">
+                <label>Slider Image</label>
+                <div>
+                    <img src="~/img/@Model.Image"
+                         style="max-width:300px; border-radius:8px;" />
+                </div>
+            </div>
+
+            <a asp-action="Index" class="btn btn-light">Back</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\helpers\\paginate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:helpers\\paginate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\productvms\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\productvms\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\productvms\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\productvms\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\productvms\\detailproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\productvms\\detailproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\productvms\\getallproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\productvms\\getallproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\slider\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\slider\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\slider\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\slider\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\slidervms\\createslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\slidervms\\createslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\slidervms\\updateslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\slidervms\\updateslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\areas\\admin\\viewmodels\\slidervms\\getallslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:areas\\admin\\viewmodels\\slidervms\\getallslidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\migrations\\20260113074225_setdefaultvaluetodesc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:migrations\\20260113074225_setdefaultvaluetodesc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\migrations\\20260113073956_addnullableindescslider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:migrations\\20260113073956_addnullableindescslider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|c:\\users\\user\\desktop\\new folder (3)\\crudvalidations\\migrations\\20260114125548_adddescriptioncolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5158B62D-26C8-4052-8E72-BA2D9EAB089E}|WebAppPractiece.csproj|solutionrelative:migrations\\20260114125548_adddescriptioncolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Services\\Implementations\\FileService.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Services\\Implementations\\FileService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Services\\Implementations\\FileService.cs",
+              "RelativeToolTip": "Areas\\Admin\\Services\\Implementations\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:28:33.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Services\\Interfaces\\IFileService.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Services\\Interfaces\\IFileService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Services\\Interfaces\\IFileService.cs",
+              "RelativeToolTip": "Areas\\Admin\\Services\\Interfaces\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:28:25.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAmwHoBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T15:22:44.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T15:14:48.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T15:14:40.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Paginate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Helpers\\Paginate.cs",
+              "RelativeDocumentMoniker": "Helpers\\Paginate.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Helpers\\Paginate.cs",
+              "RelativeToolTip": "Helpers\\Paginate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:08:47.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\UpdateProductVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\ProductVMs\\UpdateProductVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\UpdateProductVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\ProductVMs\\UpdateProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:04:43.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Helpers\\Helper.cs",
+              "RelativeDocumentMoniker": "Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Helpers\\Helper.cs",
+              "RelativeToolTip": "Helpers\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:03:30.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T12:53:28.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T13:15:52.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:52:34.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\CreateProductVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\ProductVMs\\CreateProductVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\CreateProductVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\ProductVMs\\CreateProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T13:14:18.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwHoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:59:17.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DetailProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\DetailProductVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\ProductVMs\\DetailProductVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\DetailProductVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\ProductVMs\\DetailProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:04:31.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\GetAllProductVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\ProductVMs\\GetAllProductVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\ProductVMs\\GetAllProductVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\ProductVMs\\GetAllProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:54:21.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T16:04:58.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:54:52.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260114125548_addDescriptionColumn.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260114125548_addDescriptionColumn.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260114125548_addDescriptionColumn.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260114125548_addDescriptionColumn.cs",
+              "RelativeToolTip": "Migrations\\20260114125548_addDescriptionColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:55:48.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T09:09:43.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260113073956_addNullableInDescSlider.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260113073956_addNullableInDescSlider.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260113073956_addNullableInDescSlider.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260113073956_addNullableInDescSlider.cs",
+              "RelativeToolTip": "Migrations\\20260113073956_addNullableInDescSlider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:39:57.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Models\\Slider.cs",
+              "RelativeToolTip": "Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:39:11.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T16:10:12.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowDgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T16:04:29.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T09:10:00.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateSliderVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\UpdateSliderVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\SliderVMs\\UpdateSliderVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\UpdateSliderVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\SliderVMs\\UpdateSliderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T09:10:49.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateSliderVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\CreateSliderVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\SliderVMs\\CreateSliderVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\CreateSliderVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\SliderVMs\\CreateSliderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T16:07:22.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260113074225_setDefaultvalueToDesc.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260113074225_setDefaultvalueToDesc.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260113074225_setDefaultvalueToDesc.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Migrations\\20260113074225_setDefaultvalueToDesc.cs",
+              "RelativeToolTip": "Migrations\\20260113074225_setDefaultvalueToDesc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:42:26.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetAllSliderVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\GetAllSliderVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\SliderVMs\\GetAllSliderVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\New folder (3)\\CrudValidations\\Areas\\Admin\\ViewModels\\SliderVMs\\GetAllSliderVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\SliderVMs\\GetAllSliderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:58:46.941Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

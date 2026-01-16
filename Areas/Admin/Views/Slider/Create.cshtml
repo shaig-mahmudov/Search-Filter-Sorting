@@ -1,0 +1,18 @@
+﻿@model CreateSliderVM
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Slider Create</h4>
+            <form class="forms-sample" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="exampleInputCity1">Slider Image</label>
+                    <input asp-for="Photo" class="form-control" id="exampleInputCity1" placeholder="Name">
+                    <span class="text-danger" asp-validation-for="Photo"></span>
+                </div>
+                <button type="submit" class="btn btn-primary mr-2">Submit</button>
+                <button class="btn btn-light" asp-action="Index">Back</button>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+﻿@model UpdateSliderVM
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Slider Update</h4>
+
+            <form class="forms-sample" method="post" enctype="multipart/form-data">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="form-group">
+                    <label>Current Image</label>
+                    <div class="mb-3">
+                        <img src="~/img/@Model.ExistingImage"
+                             style="max-width:300px; border-radius:8px;" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>New Image (optional)</label>
+                    <input asp-for="Photo" class="form-control">
+                    <span class="text-danger" asp-validation-for="Photo"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary mr-2">Update</button>
+                <a asp-action="Index" class="btn btn-light">Back</a>
+            </form>
+        </div>
+    </div>
+</div>
